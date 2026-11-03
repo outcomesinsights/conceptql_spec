@@ -4,9 +4,9 @@ title: May the operator icons (operators.svg, made 2016-2017 by Dray Lacy and Ma
 status: captured
 type: question
 created_at: 2026-11-03T17:12:17.260880+00:00
-updated_at: 2026-11-03T17:12:17.263303+00:00
+updated_at: 2026-11-03T17:38:24.414854+00:00
 relationships:
-  - target_id: conceptql-spec-6sm.4
+  - target_id: conceptql-spec-dcn
     rel_type: questions
-    created_at: 2026-11-03T17:12:17.263277+00:00
+    created_at: 2026-11-03T17:38:24.296658+00:00
 ---

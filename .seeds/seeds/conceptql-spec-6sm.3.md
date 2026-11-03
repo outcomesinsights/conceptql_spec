@@ -5,7 +5,7 @@ status: captured
 type: decision
 parent: conceptql-spec-6sm
 created_at: 2026-11-03T17:12:06.406457+00:00
-updated_at: 2026-11-03T17:12:17.675277+00:00
+updated_at: 2026-11-03T17:40:23.999524+00:00
 tags:
   - spec
   - examples
@@ -23,7 +23,7 @@ Child of the parent seed on moving the spec, operator documentation and diagram 
 Ryan expects some part of the spec to be the help that JDE shows for each operator. Examples help users most, and result tables and diagrams explain them.
 
 - The spec build runs each operator's examples on the test data and saves, for each example, the result rows and the diagram tree with counts. conceptql already builds that tree: `ConceptQL::Diagram.render([statement], cdb:, counts: true)`, format conceptql-diagram/v1 (used today by conceptql_spec's lib/diagram_renderer.rb).
-- The gem ships this data in a file with its own ConceptQL method (see the child seed on the move for the gem checks).
+- The spec build writes this data as artifacts at predictable paths under docs/spec/ (for example one file per operator or per example), and the gem ships them with a ConceptQL method that returns their location (see the child seed on the move for the gem checks). The API, MCP and the editor read them from there (ruled 2026-11-03, question conceptql-spec-74c).
 - JDE draws the diagram from the shipped tree and shows the shipped result table. JDE never runs a help example on its own database, which holds real data. Shipping the tree, not the statement, also keeps JDE from annotating against its production lexicon, which can give other warnings than the build did (review finding 9).
 - JDE finds an operator's help by operator name or spec_id. Today JDE only opens github.com/outcomesinsights/conceptql_spec#\<spec_id>.
 
@@ -40,6 +40,6 @@ Ryan expects some part of the spec to be the help that JDE shows for each operat
 
 ## Open
 
-- Size of the shipped data, and whether to limit rows per example.
+- Size of the shipped data: default to the README's current limit of 10 result rows per example (conceptql_spec lib/knitter.rb:141), unless the implementer finds a reason to change it and records it.
 - A link inside help text to another operator should open that operator's help in JDE.
 - How JDE draws the diagram depends on the renderer decision (child seeds on rendering).

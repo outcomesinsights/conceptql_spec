@@ -1,11 +1,13 @@
 ---
 id: conceptql-spec-6sm.4.1
 title: 'Wild hair: one Ruby renderer draws every diagram on the server, and the browser animates between the old and new SVG'
-status: captured
+status: resolved
 type: idea
 parent: conceptql-spec-6sm.4
 created_at: 2026-11-03T17:12:16.429246+00:00
-updated_at: 2026-11-03T17:12:16.429246+00:00
+updated_at: 2026-11-03T17:39:17.972209+00:00
+resolved_at: 2026-11-03T17:39:17.972200+00:00
+resolution: 'Split out on 2026-11-03 with the renderer question: continued unchanged as conceptql-spec-dcn.1, under the separate renderer pursuit conceptql-spec-dcn. Not decided here.'
 tags:
   - diagram
   - renderer

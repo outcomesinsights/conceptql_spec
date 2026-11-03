@@ -5,7 +5,7 @@ status: captured
 type: decision
 parent: conceptql-spec-6sm
 created_at: 2026-11-03T17:12:05.983586+00:00
-updated_at: 2026-11-03T17:12:05.983586+00:00
+updated_at: 2026-11-03T17:40:03.552734+00:00
 tags:
   - spec
   - metadata
@@ -67,3 +67,7 @@ The spec build makes each operator's reference section from the metadata in a fi
 ## Supersedes
 
 Bead conceptql-o29p (derive desc from the README) and the YAML design.
+
+## Ruled 2026-11-03 (question conceptql-spec-74c)
+
+The operator code is the source of all operator metadata, examples included. An example's title and statement are written in the operator class and appear in ConceptQL.metadata. Results and diagram data are never written in code: the spec build generates them as artifacts (seed conceptql-spec-6sm.3). Whether the editor puts examples into the metadata that every page carries is the editor's choice.

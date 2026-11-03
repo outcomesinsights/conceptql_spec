@@ -1,22 +1,17 @@
 ---
 id: conceptql-spec-6sm.4
 title: 'Where the diagram renderer lives: the private JDE renderer cannot serve a public conceptql build'
-status: captured
+status: resolved
 type: exploration
 parent: conceptql-spec-6sm
 created_at: 2026-11-03T17:12:06.831791+00:00
-updated_at: 2026-11-03T17:12:17.264476+00:00
+updated_at: 2026-11-03T17:39:18.411963+00:00
+resolved_at: 2026-11-03T17:39:18.411957+00:00
+resolution: Ryan ruled on 2026-11-03 that the renderer and the move of the spec into conceptql are separate pursuits. The move does not wait for the renderer. The renderer deliberation continues unchanged as conceptql-spec-dcn (child conceptql-spec-dcn.1, questions conceptql-spec-3pr and conceptql-spec-9je). Until it is decided, the spec build draws images with JDE's renderer from a local checkout, as today (see conceptql-spec-6sm.1).
 tags:
   - diagram
   - renderer
   - jde
-relationships:
-  - target_id: conceptql-spec-3pr
-    rel_type: questioned-by
-    created_at: 2026-11-03T17:12:16.829439+00:00
-  - target_id: conceptql-spec-9je
-    rel_type: questioned-by
-    created_at: 2026-11-03T17:12:17.263277+00:00
 ---
 
 Child of the parent seed on moving the spec, operator documentation and diagram rendering into conceptql. Captured 2026-11-03. Open: Ryan has not ruled.
