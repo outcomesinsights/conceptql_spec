@@ -5,7 +5,7 @@ status: captured
 type: idea
 parent: conceptql-spec-dcn
 created_at: 2026-11-03T17:38:23.361325+00:00
-updated_at: 2026-11-03T17:38:23.361325+00:00
+updated_at: 2026-11-03T18:54:42.419077+00:00
 tags:
   - diagram
   - renderer
@@ -13,7 +13,7 @@ tags:
   - hotwire
 ---
 
-Child of the seed on where the diagram renderer lives. Captured 2026-11-03. Ryan's idea, which he called a "wild hair". Not yet put to JDE's session. Not ruled.
+Child of the seed on where the diagram renderer lives. Captured 2026-11-03. Ryan's idea, which he called a "wild hair". JDE's session supports it (see "JDE's view" below, JDE seed jde-14w). Not ruled.
 
 ## The idea
 
@@ -49,3 +49,15 @@ Every diagram is drawn by one Ruby renderer in conceptql. For each edit in JDE, 
 ## Relation to option B
 
 If this idea wins, option B (move the JavaScript renderer into conceptql) is not needed. The question of the icons and styles going public remains, because the Ruby renderer needs them too.
+
+## JDE's view (session jde, 2026-11-03; full argument in JDE seed jde-14w, JDE main b7abe3724)
+
+JDE's session supports this idea after it re-examined its earlier objection. Nothing is ruled; Ryan decides.
+
+- It fits JDE's Hotwire direction (jde-3180.1.3, direction b). The Hotwire diagram spike already sends every edit to Rails and gets a new render tree back, so a server-drawn SVG adds no new wait. The spike's import-map problem (it bundles the renderer and d3 with rolldown, 68 kB) goes away: a small animation script with no bare imports needs no bundle.
+- JDE need not wait for the Ember pages to go. app/components/jam-diagram.js (206 lines) can fetch SVG from a Rails endpoint and run the same animation script. That removes the risk of two renderers drifting apart during the move.
+- Only fit-to-view measures in the browser (getBBox, renderer.js:420, text included). The browser keeps that step. JDE found no other DOM measurement in src/.
+- Diagram size in production (read-only query, 1,646 algorithms): at most 111 operators, median 3, 99th percentile 12 (upper bounds, because code arrays also match). Ruby lays out and writes trees this small in milliseconds. Rust is not needed for speed.
+- A native (Rust) renderer would need a native gem for every platform, and conceptql is also a t_shank dependency, so it would reach t_shank's Spark images and CI. If Ruby is ever slow, the order of fixes is: profile, then cache the SVG by a digest of the statement and counts, then a separate native renderer gem outside conceptql's core.
+- Hazard: PNG output. The JS CLI makes PNG with @resvg/resvg-js (the Rust library resvg). A Ruby renderer that must make PNG needs a rasterizer: rsvg-convert, ruby-vips or a resvg binding. That is the one reasonable native piece.
+- Experiments: JDE has no objection to experiment 1 (port geometry.js and the SVG output to Ruby, compare the 70 statements). Experiment 2 belongs in JDE, on branch spike/hotwire-diagram.
