@@ -1,11 +1,13 @@
 ---
 id: conceptql-spec-6sm.5
 title: Explicit hidden flag; numeric, sum, count and dedup stay hidden; delete the unused hidden column of vocabularies.csv
-status: captured
+status: resolved
 type: decision
 parent: conceptql-spec-6sm
 created_at: 2026-11-03T17:12:07.230481+00:00
-updated_at: 2026-11-03T17:12:07.230481+00:00
+updated_at: 2026-11-03T19:05:37.237621+00:00
+resolved_at: 2026-11-03T19:05:37.237611+00:00
+resolution: "Handed off on 2026-11-03: the conceptql repo carries this deliberation as conceptql-mdo.4, with the adversarial review's findings. Further decisions are recorded there, not here."
 tags:
   - operators
   - metadata

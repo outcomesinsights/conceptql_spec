@@ -1,11 +1,13 @@
 ---
 id: conceptql-spec-6sm.3
 title: Example results and diagram trees as shipped data for the diagram editor's operator help
-status: captured
+status: resolved
 type: decision
 parent: conceptql-spec-6sm
 created_at: 2026-11-03T17:12:06.406457+00:00
-updated_at: 2026-11-03T17:40:23.999524+00:00
+updated_at: 2026-11-03T19:05:36.831254+00:00
+resolved_at: 2026-11-03T19:05:36.831243+00:00
+resolution: "Handed off on 2026-11-03: the conceptql repo carries this deliberation as conceptql-mdo.3, with the adversarial review's findings. Further decisions are recorded there, not here."
 tags:
   - spec
   - examples

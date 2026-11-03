@@ -1,11 +1,13 @@
 ---
 id: conceptql-spec-6sm.2
 title: 'Operator documentation as code: desc, option texts, returns and examples in each operator class'
-status: captured
+status: resolved
 type: decision
 parent: conceptql-spec-6sm
 created_at: 2026-11-03T17:12:05.983586+00:00
-updated_at: 2026-11-03T17:40:03.552734+00:00
+updated_at: 2026-11-03T19:05:36.401894+00:00
+resolved_at: 2026-11-03T19:05:36.401883+00:00
+resolution: "Handed off on 2026-11-03: the conceptql repo carries this deliberation as conceptql-mdo.2, with the adversarial review's findings. Further decisions are recorded there, not here."
 tags:
   - spec
   - metadata

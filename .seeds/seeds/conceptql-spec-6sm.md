@@ -1,10 +1,12 @@
 ---
 id: conceptql-spec-6sm
 title: Move the ConceptQL spec, operator documentation and example results into conceptql
-status: captured
+status: resolved
 type: decision
 created_at: 2026-11-03T17:11:58.437236+00:00
-updated_at: 2026-11-03T18:15:48.280974+00:00
+updated_at: 2026-11-03T19:05:37.633292+00:00
+resolved_at: 2026-11-03T19:05:37.633279+00:00
+resolution: "Handed off on 2026-11-03: the conceptql repo carries this deliberation as conceptql-mdo (children conceptql-mdo.1 to conceptql-mdo.4), with the adversarial review's findings. Further decisions are recorded there, not here."
 tags:
   - spec
   - conceptql
