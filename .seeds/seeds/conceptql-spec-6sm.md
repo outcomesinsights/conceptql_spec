@@ -4,7 +4,7 @@ title: Move the ConceptQL spec, operator documentation and example results into 
 status: captured
 type: decision
 created_at: 2026-11-03T17:11:58.437236+00:00
-updated_at: 2026-11-03T17:39:48.741301+00:00
+updated_at: 2026-11-03T18:15:48.280974+00:00
 tags:
   - spec
   - conceptql
@@ -95,3 +95,7 @@ One source for everything that describes ConceptQL, released with the code that 
 ## conceptql_spec beads
 
 conceptql_spec-vvf and its children vvf.1 to vvf.5, and conceptql_spec-vj2, -oa9 and -201, close as superseded when the conceptql beads exist. vvf.1's list of content to port goes into the conceptql bead for step 3.
+
+## Handed off (2026-11-03)
+
+Ryan handed the migration to the conceptql session conceptql-58. conceptql now carries this deliberation as conceptql-mdo (parent decision) with conceptql-mdo.1 (copy into docs/spec/, switch order, archive), conceptql-mdo.2 (operator documentation as code and the upstream-count fix), conceptql-mdo.3 (example results and diagram trees as build artifacts) and conceptql-mdo.4 (hidden flag and the vocabularies.csv column). conceptql-mhm, mhm.1 and mhm.2 are resolved as superseded. An adversarial review of conceptql-mdo runs in conceptql. Further decisions on the migration are recorded there, not here.
