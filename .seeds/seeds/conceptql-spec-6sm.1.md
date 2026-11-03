@@ -1,11 +1,13 @@
 ---
 id: conceptql-spec-6sm.1
 title: Copy the spec into conceptql without history, switch links in a safe order, and archive conceptql_spec
-status: captured
+status: resolved
 type: decision
 parent: conceptql-spec-6sm
 created_at: 2026-11-03T17:12:05.574282+00:00
-updated_at: 2026-11-03T17:40:24.674636+00:00
+updated_at: 2026-11-03T19:05:35.921728+00:00
+resolved_at: 2026-11-03T19:05:35.921720+00:00
+resolution: "Handed off on 2026-11-03: the conceptql repo carries this deliberation as conceptql-mdo.1, with the adversarial review's findings. Further decisions are recorded there, not here."
 tags:
   - spec
   - migration
