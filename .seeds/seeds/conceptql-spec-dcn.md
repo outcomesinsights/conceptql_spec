@@ -1,10 +1,12 @@
 ---
 id: conceptql-spec-dcn
 title: 'Where the diagram renderer lives: the private JDE renderer cannot serve a public conceptql build'
-status: captured
+status: resolved
 type: exploration
 created_at: 2026-11-03T17:38:22.935454+00:00
-updated_at: 2026-11-03T17:38:24.297251+00:00
+updated_at: 2026-11-03T19:05:23.443483+00:00
+resolved_at: 2026-11-03T19:05:23.443471+00:00
+resolution: "Moved on 2026-11-03: at Ryan's request, the diagram editor's repo (jigsaw-diagram-editor) took over the renderer deliberation. It continues as jde-a0z (child jde-a0z.1, questions jde-21q and jde-90n) (JDE main 6f0c86e05). Not decided here. Further discussion happens there, not in this seed."
 tags:
   - diagram
   - renderer

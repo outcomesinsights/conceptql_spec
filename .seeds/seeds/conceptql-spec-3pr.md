@@ -1,10 +1,12 @@
 ---
 id: conceptql-spec-3pr
 title: "Which renderer: move JDE's JavaScript renderer into conceptql as a public package (JDE's recommendation), or make one Ruby renderer in conceptql draw every diagram, with the browser animating between server-drawn SVGs (Ryan's idea, seed conceptql-spec-dcn.1)? The Ruby idea needs JDE's view and two experiments first."
-status: captured
+status: resolved
 type: question
 created_at: 2026-11-03T17:12:16.827613+00:00
-updated_at: 2026-11-03T18:55:42.502486+00:00
+updated_at: 2026-11-03T19:05:22.729084+00:00
+resolved_at: 2026-11-03T19:05:22.729076+00:00
+resolution: "Moved on 2026-11-03: at Ryan's request, the diagram editor's repo (jigsaw-diagram-editor) took over the renderer deliberation. It continues as jde-21q (JDE main 6f0c86e05). Not decided here. Further discussion happens there, not in this seed."
 relationships:
   - target_id: conceptql-spec-dcn
     rel_type: questions

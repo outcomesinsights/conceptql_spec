@@ -1,11 +1,13 @@
 ---
 id: conceptql-spec-dcn.1
 title: 'Wild hair: one Ruby renderer draws every diagram on the server, and the browser animates between the old and new SVG'
-status: captured
+status: resolved
 type: idea
 parent: conceptql-spec-dcn
 created_at: 2026-11-03T17:38:23.361325+00:00
-updated_at: 2026-11-03T18:54:42.419077+00:00
+updated_at: 2026-11-03T19:05:22.297297+00:00
+resolved_at: 2026-11-03T19:05:22.297287+00:00
+resolution: "Moved on 2026-11-03: at Ryan's request, the diagram editor's repo (jigsaw-diagram-editor) took over the renderer deliberation. It continues as jde-a0z.1 (JDE's own view is in jde-14w) (JDE main 6f0c86e05). Not decided here. Further discussion happens there, not in this seed."
 tags:
   - diagram
   - renderer
