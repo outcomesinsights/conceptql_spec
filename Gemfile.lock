@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/outcomesinsights/conceptql.git
-  revision: 4b06a665230086c89402b4f9d3e2f4e0e087a8bd
+  revision: bb74973705e0083fbda5f59c939548e495678e53
   branch: main
   specs:
     conceptql (0.9.0)
@@ -52,7 +52,7 @@ GEM
     facets (3.2.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    json (3.1.0)
+    json (3.2.0)
     kramdown (2.5.2)
       rexml (>= 3.4.4)
     kramdown-parser-gfm (1.1.0)
@@ -94,7 +94,7 @@ GEM
       rake-compiler-dock (= 1.12.0)
     rexml (3.4.4)
     securerandom (0.4.1)
-    sequel (5.110.0)
+    sequel (5.111.0)
       bigdecimal
     sequel-sqlformat (0.1.0)
       rb_sys (~> 0.9)
