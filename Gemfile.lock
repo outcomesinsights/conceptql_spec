@@ -15,7 +15,7 @@ GIT
 
 GIT
   remote: https://github.com/outcomesinsights/sequelizer.git
-  revision: e43ac30e1a2c034d66e6f1a0d15eff0703e8ccaf
+  revision: 8faf59a6b2a602074a2054b4ca53f15a6a4634f0
   branch: main
   specs:
     sequelizer (0.5.0)
@@ -94,7 +94,7 @@ GEM
       rake-compiler-dock (= 1.12.0)
     rexml (3.4.4)
     securerandom (0.4.1)
-    sequel (5.110.0)
+    sequel (5.111.0)
       bigdecimal
     sequel-sqlformat (0.1.0)
       rb_sys (~> 0.9)
