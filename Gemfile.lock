@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/outcomesinsights/conceptql.git
-  revision: bb74973705e0083fbda5f59c939548e495678e53
+  revision: 9768933f12b1d5db1e34acd2dedb4624e5bba3b9
   branch: main
   specs:
     conceptql (0.9.0)
@@ -48,7 +48,7 @@ GEM
     connection_pool (3.0.3)
     csv (3.3.7)
     dotenv (3.2.0)
-    drb (2.2.3)
+    drb (2.3.0)
     facets (3.2.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
@@ -82,19 +82,19 @@ GEM
     pg (1.7.1-x86_64-darwin)
     pg (1.7.1-x86_64-linux)
     pg (1.7.1-x86_64-linux-musl)
-    prism (2.1.0)
-    prism (2.1.0-aarch64-linux-gnu)
-    prism (2.1.0-aarch64-linux-musl)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
-    prism (2.1.0-x86_64-linux-musl)
+    prism (2.2.0)
+    prism (2.2.0-aarch64-linux-gnu)
+    prism (2.2.0-aarch64-linux-musl)
+    prism (2.2.0-arm64-darwin)
+    prism (2.2.0-x86_64-darwin)
+    prism (2.2.0-x86_64-linux-gnu)
+    prism (2.2.0-x86_64-linux-musl)
     rake-compiler-dock (1.12.0)
     rb_sys (0.9.130)
       rake-compiler-dock (= 1.12.0)
     rexml (3.4.4)
     securerandom (0.4.1)
-    sequel (5.111.0)
+    sequel (5.111.1)
       bigdecimal
     sequel-sqlformat (0.1.0)
       rb_sys (~> 0.9)
