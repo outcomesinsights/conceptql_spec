@@ -1,3 +1,5 @@
+> **This repository is archived.** The ConceptQL specification now lives in conceptql at [docs/spec/README.md](https://github.com/outcomesinsights/conceptql/blob/main/docs/spec/README.md).
+
 # ConceptQL Specification
 
 [ConceptQL](https://github.com/outcomesinsights/conceptql) (pronounced concept-Q-L) is a high-level language that lets researchers define their research algorithms without ambiguity. It has run in production since 2014 as the core of our study-building software, [Jigsaw](https://jigsaw.io).

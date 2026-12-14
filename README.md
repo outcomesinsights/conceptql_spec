@@ -1,3 +1,5 @@
+> **This repository is archived.** The ConceptQL specification now lives in conceptql at [docs/spec/README.md](https://github.com/outcomesinsights/conceptql/blob/main/docs/spec/README.md).
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
